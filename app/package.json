@@ -1,0 +1,10 @@
+{
+  "name": "infraforge-deployops",
+  "version": "1.0.0",
+  "description": "InfraForge automated application deployment demonstration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
