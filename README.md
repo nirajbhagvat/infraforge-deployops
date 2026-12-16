@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InfraForge DeployOps
 
 An automated application deployment demonstration built by InfraForge.
@@ -40,3 +41,7 @@ deployment, health verification, and rollback workflows.
 ### Environment
 Initially tested in a private Rocky Linux 9 VMware lab.
 
+=======
+# infraforge-deployops
+Automated application deployment using Docker, GitHub Actions and Rocky Linux
+>>>>>>> 528de1ceec529338a641730504f41b8893807b17
