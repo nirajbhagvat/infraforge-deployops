@@ -49,7 +49,7 @@ const server = http.createServer((req, res) => {
             </head>
             <body>
                 <main>
-                    <h1>InfraForge DeployOps</h1>
+                    <h1>InfraForge DeployOps - Version 2</h1>
                     <p>Infrastructure. Deployment. Operations.</p>
                     <p>
                         This application is running inside a Docker
