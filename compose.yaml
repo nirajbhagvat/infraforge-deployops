@@ -1,8 +1,6 @@
 services:
   infraforge-app:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: ghcr.io/nirajbhagvat/infraforge-deployops:2ae2773863832991fa0d6d3736e9a16e1989cc5b
 
     container_name: infraforge-deployops
 
