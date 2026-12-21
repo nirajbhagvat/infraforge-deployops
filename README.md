@@ -44,6 +44,18 @@ flowchart TD
 | Git | Source control and version management |
 | Linux CLI | Server administration and troubleshooting |
 
+## Project Screenshots
+
+### Application Homepage
+![InfraForge DeployOps Homepage](docs/screenshots/homepage.png)
+![InfraForge DeployOps Homepage-Scrolling](docs/screenshots/homepage-scroll.png)
+
+### CI/CD Pipeline
+![GitHub Actions CI/CD](docs/screenshots/github-actions.png)
+
+### Deployment Architecture
+![InfraForge DeployOps Architecture](docs/screenshots/architecture.png)
+
 ## Key Features
 
 - **Docker containerization:** Packages the Node.js application into a Docker image.
